@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #061b2d;
+  --navy-900: #0a2942;
+  --sky-glow: #63d5ff;
+  --surface-white: #ffffff;
+  --surface-soft: #f4f7fa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-white);
+  color: var(--navy-950);
+  font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+
+/* Scrollbar sutil alinhada à identidade */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f7fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9cad8;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0a2942;
+}
