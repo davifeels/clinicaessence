@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, MapPin, Sparkles, ShieldCheck } from "lucide-react";
+import { assetUrl } from "@/config/clinic";
 
 export function Hero() {
   return (
@@ -108,7 +109,7 @@ export function Hero() {
           <div className="relative overflow-hidden rounded-[2rem] border border-[#061B2D]/10 bg-[#061B2D] p-2 shadow-[0_30px_70px_rgba(6,27,45,0.16)]">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem]">
               <Image
-                src="/images/hero-clinic.jpg"
+                src={assetUrl("/images/hero-clinic.jpg")}
                 alt="Consultório odontológico moderno da Clínica ESSENCE com iluminação sofisticada"
                 fill
                 priority

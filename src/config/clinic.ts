@@ -48,6 +48,12 @@ export const CLINIC_CONFIG = {
   conceptCredit: "Conceito digital desenvolvido pela SYNKORA.",
 } as const;
 
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export function assetUrl(path: string): string {
+  return `${BASE_PATH}${path}`;
+}
+
 export function buildWhatsAppUrl(message: string): string {
   const cleanNumber = CLINIC_CONFIG.contact.whatsappNumber.replace(/\D/g, "");
   const encoded = encodeURIComponent(message);

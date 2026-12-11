@@ -4,7 +4,12 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, CheckCircle2, X } from "lucide-react";
-import { SPECIALTIES, type Specialty, buildWhatsAppUrl } from "@/config/clinic";
+import {
+  SPECIALTIES,
+  type Specialty,
+  assetUrl,
+  buildWhatsAppUrl,
+} from "@/config/clinic";
 
 export function Specialties() {
   const [selected, setSelected] = useState<Specialty | null>(null);
@@ -43,7 +48,7 @@ export function Specialties() {
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#061B2D]/5">
                 <Image
-                  src={item.image}
+                  src={assetUrl(item.image)}
                   alt={item.alt}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -101,7 +106,7 @@ export function Specialties() {
             >
               <div className="relative h-52 w-full">
                 <Image
-                  src={selected.image}
+                  src={assetUrl(selected.image)}
                   alt={selected.alt}
                   fill
                   className="object-cover"

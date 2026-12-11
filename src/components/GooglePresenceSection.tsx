@@ -10,7 +10,7 @@ import {
   MessageSquareText,
   Sparkles,
 } from "lucide-react";
-import { CLINIC_CONFIG, buildWhatsAppUrl } from "@/config/clinic";
+import { CLINIC_CONFIG, assetUrl, buildWhatsAppUrl } from "@/config/clinic";
 
 export function GooglePresenceSection() {
   return (
@@ -154,7 +154,7 @@ export function GooglePresenceSection() {
                   <div className="grid grid-cols-2 gap-2.5 sm:col-span-5 sm:grid-cols-1">
                     <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
                       <Image
-                        src="/images/hero-clinic.jpg"
+                        src={assetUrl("/images/hero-clinic.jpg")}
                         alt="Consultório odontológico da Clínica ESSENCE"
                         fill
                         className="object-cover"
@@ -162,7 +162,7 @@ export function GooglePresenceSection() {
                     </div>
                     <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
                       <Image
-                        src="/images/about-clinic.jpg"
+                        src={assetUrl("/images/about-clinic.jpg")}
                         alt="Recepção da Clínica ESSENCE"
                         fill
                         className="object-cover"

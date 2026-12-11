@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
+import { assetUrl } from "@/config/clinic";
 
 const PILLARS = [
   "Acolhimento atencioso desde o primeiro contato",
@@ -25,7 +26,7 @@ export function AboutSection() {
           <div className="relative overflow-hidden rounded-[2rem] border border-[#061B2D]/10 bg-[#F4F7FA] p-2 shadow-[0_24px_60px_rgba(6,27,45,0.08)]">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem]">
               <Image
-                src="/images/about-clinic.jpg"
+                src={assetUrl("/images/about-clinic.jpg")}
                 alt="Recepção e ambiente interno sofisticado da Clínica ESSENCE"
                 fill
                 className="object-cover"
