@@ -107,10 +107,10 @@ export default function ClinicLinksPage() {
               <div className="flex items-center gap-4">
                 <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-2xl bg-[#061B2D]">
                   <Image
-                    src={assetUrl("/images/spec-lentes.jpg")}
-                    alt="Agendar avaliação na Essence"
+                    src={assetUrl("/images/doutor-essence.jpg")}
+                    alt="Atendimento direto com a equipe da Essence"
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                   <span className="absolute bottom-1 right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#25D366] text-white shadow">
                     <MessageCircle className="h-3 w-3" />
