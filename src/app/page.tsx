@@ -8,6 +8,7 @@ import { PatientsSection } from "@/components/PatientsSection";
 import { BookingCta } from "@/components/BookingCta";
 import { LocationContact } from "@/components/LocationContact";
 import { Footer } from "@/components/Footer";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 export default function HomePage() {
   return (
@@ -24,6 +25,7 @@ export default function HomePage() {
         <LocationContact />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

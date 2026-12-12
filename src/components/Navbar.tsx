@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X, CalendarCheck } from "lucide-react";
+import { Menu, X, CalendarCheck, Instagram } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { EssenceLogo } from "@/components/EssenceLogo";
+import { CLINIC_CONFIG, buildWhatsAppUrl } from "@/config/clinic";
 
 const NAV_ITEMS = [
   { label: "Início", href: "#inicio" },
@@ -58,10 +59,24 @@ export function Navbar() {
           ))}
         </nav>
 
-        {/* Botão Agendar + Toggle Mobile */}
-        <div className="flex items-center gap-3">
+        {/* Botão Agendar + Instagram + Toggle Mobile */}
+        <div className="flex items-center gap-2.5">
           <a
-            href="#contato"
+            href={CLINIC_CONFIG.contact.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram oficial @clinica_essenceroriz"
+            className="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#061B2D]/12 bg-white text-[#061B2D] transition hover:border-[#63D5FF] hover:bg-[#F4F7FA]"
+          >
+            <Instagram className="h-4 w-4" />
+          </a>
+
+          <a
+            href={buildWhatsAppUrl(
+              "Olá! Gostaria de agendar uma avaliação na Essence Clínica Odontológica e Estética."
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-2 rounded-full bg-[#061B2D] px-5 py-2.5 text-xs font-bold tracking-[0.08em] text-white shadow-[0_10px_25px_rgba(6,27,45,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0A2942]"
           >
             <CalendarCheck className="h-4 w-4 text-[#63D5FF]" />

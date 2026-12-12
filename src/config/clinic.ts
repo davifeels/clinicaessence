@@ -21,8 +21,8 @@ export interface Differential {
  */
 export const CLINIC_CONFIG = {
   brandName: "ESSENCE",
-  fullName: "ESSENCE — Clínica Odontológica e Estética",
-  tagline: "Odontologia e Estética em Planaltina-DF",
+  fullName: "Essence Clínica Odontológica e Estética",
+  tagline: "Transforme seu sorriso e aparência facial em Planaltina-DF",
   location: {
     neighborhood: "Jardim Roriz",
     city: "Planaltina",
@@ -62,49 +62,49 @@ export function buildWhatsAppUrl(message: string): string {
 
 export const SPECIALTIES: Specialty[] = [
   {
-    id: "implantes",
-    title: "Implantes Dentários",
-    shortDesc:
-      "Reabilitação oral com planejamento preciso para devolver segurança ao mastigar e sorrir.",
-    details:
-      "Os implantes dentários oferecem uma base estável e duradoura para substituir dentes ausentes, preservando a estética e a função mastigatória com conforto.",
-    highlights: [
-      "Planejamento individualizado",
-      "Foco em naturalidade e estabilidade",
-      "Acompanhamento em cada fase",
-    ],
-    image: "/images/spec-implantes.jpg",
-    alt: "Modelo de implante dentário em ambiente clínico moderno",
-  },
-  {
     id: "lentes-facetas",
-    title: "Lentes e Facetas",
+    title: "Lentes de Contato Dentais",
     shortDesc:
-      "Harmonia, proporção e luminosidade planejadas sob medida para o seu sorriso.",
+      "Sorriso perfeito com lentes ultrafinas e naturais, planejadas sob medida para o seu rosto.",
     details:
-      "As lentes e facetas dentárias corrigem formato, cor e pequenos desalinhamentos com acabamento delicado e resultado natural.",
+      "As lentes de contato dentais corrigem formato, cor e proporções do sorriso com lâminas ultrafinas e acabamento natural.",
     highlights: [
-      "Design alinhado aos traços do rosto",
-      "Acabamento estético refinado",
-      "Avaliação prévia detalhada",
+      "Lentes ultrafinas de alta naturalidade",
+      "Design alinhado aos traços faciais",
+      "Avaliação estética personalizada",
     ],
     image: "/images/spec-lentes.jpg",
-    alt: "Sorriso natural e harmônico com lentes dentais",
+    alt: "Sorriso natural e harmônico com lentes de contato dentais",
   },
   {
-    id: "ortodontia",
-    title: "Ortodontia e Alinhadores",
+    id: "botox",
+    title: "Botox (Estético e Bruxismo)",
     shortDesc:
-      "Alinhamento dental discreto e confortável com acompanhamento contínuo.",
+      "Rejuvenesça, suavize linhas de expressão ou trate o bruxismo com segurança.",
     details:
-      "Opções modernas de ortodontia, incluindo alinhadores transparentes, pensadas para unir eficiência clínica, discrição e praticidade na rotina.",
+      "Aplicações precisas tanto para suavizar linhas de expressão mantendo a naturalidade quanto para o alívio terapêutico do bruxismo e tensão muscular.",
     highlights: [
-      "Alternativas discretas e confortáveis",
-      "Planejamento digital de evolução",
-      "Acompanhamento periódico próximo",
+      "Suavização natural de linhas de expressão",
+      "Tratamento eficaz para bruxismo",
+      "Protocolo seguro e individualizado",
     ],
-    image: "/images/spec-alinhadores.jpg",
-    alt: "Alinhador ortodôntico transparente em superfície minimalista",
+    image: "/images/spec-botox.jpg",
+    alt: "Protocolo de botox e estética facial em ambiente clínico",
+  },
+  {
+    id: "harmonizacao",
+    title: "Estética e Harmonização Facial",
+    shortDesc:
+      "Realce sua beleza, equilibrando traços faciais para mais confiança no dia a dia.",
+    details:
+      "Estética odontológica facial pensada para valorizar contornos e proporções com leveza, integrando a beleza do sorriso à harmonia do rosto.",
+    highlights: [
+      "Equilíbrio dos traços faciais sem exageros",
+      "Integração entre sorriso e estética facial",
+      "Planejamento personalizado para sua confiança",
+    ],
+    image: "/images/spec-harmonizacao.jpg",
+    alt: "Perfil facial harmônico com estética facial natural",
   },
   {
     id: "clareamento",
@@ -122,34 +122,34 @@ export const SPECIALTIES: Specialty[] = [
     alt: "Consultório preparado para clareamento dental moderno",
   },
   {
-    id: "harmonizacao",
-    title: "Harmonização Facial",
+    id: "implantes",
+    title: "Implantes Dentários",
     shortDesc:
-      "Equilíbrio, contorno e valorização da sua beleza natural sem exageros.",
+      "Reabilitação oral com planejamento preciso para devolver segurança ao mastigar e sorrir.",
     details:
-      "Procedimentos estéticos faciais planejados para realçar proporções e suavizar marcas do tempo, respeitando a identidade de cada paciente.",
+      "Os implantes dentários oferecem uma base estável e duradoura para substituir dentes ausentes, preservando a estética e a função mastigatória com conforto.",
     highlights: [
-      "Visão estética natural e equilibrada",
-      "Avaliação facial completa",
-      "Integração com a estética do sorriso",
+      "Planejamento individualizado",
+      "Foco em naturalidade e estabilidade",
+      "Acompanhamento em cada fase",
     ],
-    image: "/images/spec-harmonizacao.jpg",
-    alt: "Perfil facial harmônico em iluminação suave de estúdio",
+    image: "/images/spec-implantes.jpg",
+    alt: "Modelo de implante dentário em ambiente clínico moderno",
   },
   {
-    id: "botox",
-    title: "Botox e Estética Facial",
+    id: "ortodontia",
+    title: "Ortodontia e Alinhadores",
     shortDesc:
-      "Prevenção e suavização de linhas de expressão com precisão e leveza.",
+      "Alinhamento dental discreto e confortável com acompanhamento contínuo.",
     details:
-      "Aplicações estéticas e funcionais conduzidas com critério técnico para proporcionar aparência descansada, natural e harmônica.",
+      "Opções modernas de ortodontia, incluindo alinhadores transparentes, pensadas para unir eficiência clínica, discrição e praticidade na rotina.",
     highlights: [
-      "Preservação da expressividade natural",
-      "Protocolos preventivos e corretivos",
-      "Ambiente seguro e acolhedor",
+      "Alternativas discretas e confortáveis",
+      "Planejamento digital de evolução",
+      "Acompanhamento periódico próximo",
     ],
-    image: "/images/spec-botox.jpg",
-    alt: "Instrumentos minimalistas de estética facial em mármore branco",
+    image: "/images/spec-alinhadores.jpg",
+    alt: "Alinhador ortodôntico transparente em superfície minimalista",
   },
 ];
 

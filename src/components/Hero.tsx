@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, MapPin, Sparkles, ShieldCheck } from "lucide-react";
-import { assetUrl } from "@/config/clinic";
+import { ArrowRight, MapPin, Sparkles, ShieldCheck, Instagram, MessageCircle } from "lucide-react";
+import { CLINIC_CONFIG, assetUrl, buildWhatsAppUrl } from "@/config/clinic";
 
 export function Hero() {
   return (
@@ -46,24 +46,41 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-[#061B2D]/72 sm:text-lg">
-            Odontologia e estética com cuidado personalizado, tecnologia e
-            excelência em cada detalhe.
+            Transforme seu sorriso e aparência facial. Todas as especialidades
+            odontológicas e estética facial em um só lugar, com tecnologia e
+            cuidado personalizado.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+          <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
             <a
-              href="#contato"
+              href={buildWhatsAppUrl(
+                "Olá! Vi o site da Essence Clínica Odontológica e Estética e gostaria de agendar minha avaliação."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-[#061B2D] px-7 py-4 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(6,27,45,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0A2942]"
             >
+              <MessageCircle className="h-4 w-4 text-[#63D5FF]" />
               Agende sua avaliação
               <ArrowRight className="h-4 w-4 text-[#63D5FF] transition-transform duration-300 group-hover:translate-x-1" />
             </a>
 
             <a
               href="#especialidades"
-              className="inline-flex items-center justify-center rounded-full border border-[#061B2D]/15 bg-white px-7 py-4 text-sm font-semibold text-[#061B2D] transition-all duration-300 hover:border-[#061B2D]/35 hover:bg-[#F4F7FA]"
+              className="inline-flex items-center justify-center rounded-full border border-[#061B2D]/15 bg-white px-6 py-4 text-sm font-semibold text-[#061B2D] transition-all duration-300 hover:border-[#061B2D]/35 hover:bg-[#F4F7FA]"
             >
               Conheça nossas especialidades
+            </a>
+
+            <a
+              href={CLINIC_CONFIG.contact.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram oficial da Clínica Essence"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#061B2D]/12 bg-white px-5 py-4 text-sm font-semibold text-[#0A2942] transition-all duration-300 hover:border-[#63D5FF] hover:bg-[#F4F7FA]"
+            >
+              <Instagram className="h-4 w-4" />
+              Instagram
             </a>
           </div>
 
