@@ -7,15 +7,9 @@ import {
   MapPin,
   Instagram,
   ArrowUpRight,
-  Sparkles,
   ChevronRight,
 } from "lucide-react";
-import {
-  CLINIC_CONFIG,
-  SPECIALTIES,
-  assetUrl,
-  buildWhatsAppUrl,
-} from "@/config/clinic";
+import { CLINIC_CONFIG, assetUrl, buildWhatsAppUrl } from "@/config/clinic";
 
 export const metadata: Metadata = {
   title: "Links Oficiais | Essence Clínica Odontológica e Estética",
@@ -196,59 +190,6 @@ export default function ClinicLinksPage() {
           </div>
           <ChevronRight className="h-4 w-4 shrink-0 text-white/45 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#63D5FF]" />
         </a>
-
-        {/* Vitrine Interativa de Procedimentos com Fotos Reais */}
-        <section className="mt-6">
-          <div className="mb-3 flex items-center justify-between px-1">
-            <div className="flex items-center gap-2">
-              <Sparkles className="h-3.5 w-3.5 text-[#63D5FF]" />
-              <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-white/80">
-                Especialidades
-              </h2>
-            </div>
-            <Link
-              href="/#especialidades"
-              className="text-xs font-semibold text-[#63D5FF] transition hover:text-white"
-            >
-              Ver todas &rarr;
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 gap-3">
-            {SPECIALTIES.map((spec) => (
-              <a
-                key={spec.id}
-                href={buildWhatsAppUrl(
-                  `Olá! Gostaria de saber mais sobre ${spec.title} na Essence Clínica Odontológica e Estética.`
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#0A2942]/50 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/50"
-              >
-                <div className="relative h-24 w-full overflow-hidden">
-                  <Image
-                    src={assetUrl(spec.image)}
-                    alt={spec.alt}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/40 to-transparent"
-                  />
-                </div>
-                <div className="p-3">
-                  <p className="text-xs font-bold leading-snug text-white">
-                    {spec.title}
-                  </p>
-                  <p className="mt-1 text-[10px] font-medium text-[#63D5FF]/90">
-                    Consultar no WhatsApp &rarr;
-                  </p>
-                </div>
-              </a>
-            ))}
-          </div>
-        </section>
 
         {/* Rodapé discreto */}
         <footer className="mt-auto pt-8 text-center text-[11px] text-white/45">
