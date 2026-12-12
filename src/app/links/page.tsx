@@ -135,24 +135,34 @@ export default function ClinicLinksPage() {
               </span>
             </a>
 
-            {/* Bento Grid 2 Colunas — Site Oficial + Instagram */}
+            {/* Bento Grid 2 Colunas — Site Oficial + Instagram com imagens reais */}
             <div className="grid flex-1 grid-cols-1 gap-4 sm:grid-cols-2">
               <Link
                 href="/"
-                className="group flex flex-col justify-between overflow-hidden rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/40 hover:bg-white/[0.08]"
+                className="group relative flex min-h-[190px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-white/15 bg-[#0A2942] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/50"
               >
-                <div className="flex items-center justify-between">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#63D5FF]/15 text-[#63D5FF]">
+                <Image
+                  src={assetUrl("/images/hero-clinic.jpg")}
+                  alt="Consultório odontológico moderno da Clínica ESSENCE"
+                  fill
+                  className="object-cover opacity-55 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-65"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/70 to-[#061B2D]/35"
+                />
+
+                <div className="relative z-10 flex items-center justify-between">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#63D5FF]/20 text-[#63D5FF] backdrop-blur-md">
                     <Globe className="h-5 w-5" />
                   </span>
-                  <ArrowUpRight className="h-5 w-5 text-white/45 transition group-hover:text-[#63D5FF]" />
+                  <ArrowUpRight className="h-5 w-5 text-white/75 transition group-hover:text-[#63D5FF]" />
                 </div>
 
-                <div className="mt-6">
+                <div className="relative z-10 mt-8">
                   <p className="text-base font-bold text-white">Site Oficial</p>
-                  <p className="mt-1 text-xs leading-relaxed text-white/65">
-                    Conheça nossa estrutura, diferenciais e todas as
-                    especialidades da clínica.
+                  <p className="mt-1 text-xs leading-relaxed text-white/80">
+                    Conheça nossa estrutura, diferenciais e especialidades.
                   </p>
                 </div>
               </Link>
@@ -161,47 +171,66 @@ export default function ClinicLinksPage() {
                 href={CLINIC_CONFIG.contact.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col justify-between overflow-hidden rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/40 hover:bg-white/[0.08]"
+                className="group relative flex min-h-[190px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-white/15 bg-[#0A2942] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/50"
               >
-                <div className="flex items-center justify-between">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-white">
+                <Image
+                  src={assetUrl("/images/spec-harmonizacao.jpg")}
+                  alt="Estética facial e sorriso na Clínica ESSENCE"
+                  fill
+                  className="object-cover opacity-55 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-65"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/70 to-[#061B2D]/35"
+                />
+
+                <div className="relative z-10 flex items-center justify-between">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/15 text-white backdrop-blur-md">
                     <Instagram className="h-5 w-5" />
                   </span>
-                  <ArrowUpRight className="h-5 w-5 text-white/45 transition group-hover:text-[#63D5FF]" />
+                  <ArrowUpRight className="h-5 w-5 text-white/75 transition group-hover:text-[#63D5FF]" />
                 </div>
 
-                <div className="mt-6">
+                <div className="relative z-10 mt-8">
                   <p className="text-base font-bold text-white">Instagram</p>
-                  <p className="mt-1 text-xs leading-relaxed text-white/65">
-                    {CLINIC_CONFIG.contact.instagramHandle} &bull; Acompanhe
-                    resultados e novidades.
+                  <p className="mt-1 text-xs leading-relaxed text-white/80">
+                    {CLINIC_CONFIG.contact.instagramHandle} &bull; Resultados e
+                    novidades.
                   </p>
                 </div>
               </a>
             </div>
 
-            {/* Card de Localização Real */}
+            {/* Card de Localização Real com miniatura do consultório */}
             <a
               href={CLINIC_CONFIG.location.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-between gap-4 rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/40 hover:bg-white/[0.08]"
+              className="group flex items-center justify-between gap-4 rounded-[1.75rem] border border-white/12 bg-white/[0.06] p-4 pr-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#63D5FF]/45 hover:bg-white/[0.09]"
             >
               <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#0A2942] text-[#63D5FF] ring-1 ring-white/10">
-                  <MapPin className="h-5 w-5" />
+                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-white/15 bg-[#0A2942]">
+                  <Image
+                    src={assetUrl("/images/spec-clareamento.jpg")}
+                    alt="Estrutura da Clínica ESSENCE no Jardim Roriz"
+                    fill
+                    className="object-cover opacity-80"
+                  />
+                  <span className="absolute inset-0 flex items-center justify-center bg-[#061B2D]/45 text-[#63D5FF]">
+                    <MapPin className="h-5 w-5" />
+                  </span>
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white sm:text-base">
                     Como Chegar no Jardim Roriz
                   </p>
-                  <p className="mt-0.5 text-xs text-white/65">
+                  <p className="mt-0.5 text-xs text-white/70">
                     Setor Res. Norte A, Q. 4, Conj. 4K, Lote 2 &bull;
                     Planaltina-DF
                   </p>
                 </div>
               </div>
-              <ChevronRight className="h-5 w-5 shrink-0 text-white/45 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#63D5FF]" />
+              <ChevronRight className="h-5 w-5 shrink-0 text-white/55 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#63D5FF]" />
             </a>
           </div>
         </div>
