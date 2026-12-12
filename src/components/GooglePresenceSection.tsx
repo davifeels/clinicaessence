@@ -103,6 +103,15 @@ export function GooglePresenceSection() {
                     <p className="text-sm font-medium text-[#0A2942]/80">
                       Clínica odontológica &bull; Estética Facial
                     </p>
+                    <div className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#061B2D]">
+                      <span>4,8</span>
+                      <span className="text-amber-500" aria-hidden="true">
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </span>
+                      <span className="text-[#061B2D]/60">
+                        (23 avaliações no Google)
+                      </span>
+                    </div>
 
                     <div className="mt-4 flex items-start gap-2 text-sm text-[#061B2D]/75">
                       <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0A2942]" />
@@ -154,8 +163,8 @@ export function GooglePresenceSection() {
                   <div className="grid grid-cols-2 gap-2.5 sm:col-span-5 sm:grid-cols-1">
                     <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
                       <Image
-                        src={assetUrl("/images/hero-clinic.jpg")}
-                        alt="Consultório odontológico da Clínica ESSENCE"
+                        src={assetUrl("/images/fachada-essence.jpg")}
+                        alt="Fachada oficial da Essence Clínica Odontológica e Estética no Jardim Roriz"
                         fill
                         className="object-cover"
                       />

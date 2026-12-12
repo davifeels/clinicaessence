@@ -211,10 +211,10 @@ export default function ClinicLinksPage() {
               <div className="flex items-center gap-4">
                 <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-white/15 bg-[#0A2942]">
                   <Image
-                    src={assetUrl("/images/spec-clareamento.jpg")}
-                    alt="Estrutura da Clínica ESSENCE no Jardim Roriz"
+                    src={assetUrl("/images/fachada-essence.jpg")}
+                    alt="Fachada da Essence Clínica Odontológica e Estética no Jardim Roriz"
                     fill
-                    className="object-cover opacity-80"
+                    className="object-cover opacity-85"
                   />
                   <span className="absolute inset-0 flex items-center justify-center bg-[#061B2D]/45 text-[#63D5FF]">
                     <MapPin className="h-5 w-5" />
