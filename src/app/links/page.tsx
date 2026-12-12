@@ -145,11 +145,11 @@ export default function ClinicLinksPage() {
                   src={assetUrl("/images/hero-clinic.jpg")}
                   alt="Consultório odontológico moderno da Clínica ESSENCE"
                   fill
-                  className="object-cover opacity-55 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-65"
+                  className="object-cover opacity-85 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-95"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/70 to-[#061B2D]/35"
+                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/45 to-transparent"
                 />
 
                 <div className="relative z-10 flex items-center justify-between">
@@ -177,11 +177,11 @@ export default function ClinicLinksPage() {
                   src={assetUrl("/images/spec-harmonizacao.jpg")}
                   alt="Estética facial e sorriso na Clínica ESSENCE"
                   fill
-                  className="object-cover opacity-55 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-65"
+                  className="object-cover opacity-85 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-95"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/70 to-[#061B2D]/35"
+                  className="absolute inset-0 bg-gradient-to-t from-[#061B2D] via-[#061B2D]/45 to-transparent"
                 />
 
                 <div className="relative z-10 flex items-center justify-between">
