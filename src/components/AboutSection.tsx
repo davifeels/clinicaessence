@@ -14,7 +14,7 @@ const PILLARS = [
 export function AboutSection() {
   return (
     <section id="sobre" className="bg-white py-20 sm:py-28">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14">
+      <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14 lg:px-12">
         {/* Fotografia da Clínica */}
         <motion.div
           initial={{ opacity: 0, x: -24 }}

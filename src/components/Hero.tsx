@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-gradient-to-b from-[#F4F7FA] via-white to-white pt-28 pb-20 sm:pt-36 sm:pb-28"
+      className="relative flex min-h-[72vh] items-center overflow-hidden bg-gradient-to-b from-[#F4F7FA] via-white to-white pt-24 pb-14 sm:pt-28 sm:pb-16"
     >
       {/* Luz ambiente sutil */}
       <div
@@ -21,13 +21,13 @@ export function Hero() {
         className="pointer-events-none absolute bottom-0 left-0 h-[380px] w-[380px] rounded-full bg-[#0A2942]/6 blur-[110px]"
       />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
+      <div className="relative mx-auto grid w-full max-w-[1440px] items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-12 lg:px-12">
         {/* Texto Hero */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          className="lg:col-span-6"
+          className="lg:col-span-5"
         >
           <div className="inline-flex items-center gap-2 rounded-full border border-[#061B2D]/10 bg-white px-4 py-1.5 text-xs font-semibold text-[#0A2942] shadow-sm">
             <MapPin className="h-3.5 w-3.5 text-[#0A2942]" />
@@ -51,14 +51,14 @@ export function Hero() {
             cuidado personalizado.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={buildWhatsAppUrl(
                 "Olá! Vi o site da Essence Clínica Odontológica e Estética e gostaria de agendar minha avaliação."
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-[#061B2D] px-7 py-4 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(6,27,45,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0A2942]"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#061B2D] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(6,27,45,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0A2942]"
             >
               <MessageCircle className="h-4 w-4 text-[#63D5FF]" />
               Agende sua avaliação
@@ -67,9 +67,9 @@ export function Hero() {
 
             <a
               href="#especialidades"
-              className="inline-flex items-center justify-center rounded-full border border-[#061B2D]/15 bg-white px-6 py-4 text-sm font-semibold text-[#061B2D] transition-all duration-300 hover:border-[#061B2D]/35 hover:bg-[#F4F7FA]"
+              className="inline-flex items-center justify-center rounded-full border border-[#061B2D]/15 bg-white px-5 py-3.5 text-sm font-semibold text-[#061B2D] transition-all duration-300 hover:border-[#061B2D]/35 hover:bg-[#F4F7FA]"
             >
-              Conheça nossas especialidades
+              Especialidades
             </a>
 
             <a
@@ -77,10 +77,9 @@ export function Hero() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram oficial da Clínica Essence"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#061B2D]/12 bg-white px-5 py-4 text-sm font-semibold text-[#0A2942] transition-all duration-300 hover:border-[#63D5FF] hover:bg-[#F4F7FA]"
+              className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-[#061B2D]/12 bg-white text-[#0A2942] transition-all duration-300 hover:border-[#63D5FF] hover:bg-[#F4F7FA]"
             >
               <Instagram className="h-4 w-4" />
-              Instagram
             </a>
           </div>
 
@@ -121,7 +120,7 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.97, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          className="relative lg:col-span-6"
+          className="relative lg:col-span-7"
         >
           <div className="relative overflow-hidden rounded-[2rem] border border-[#061B2D]/10 bg-[#061B2D] p-2 shadow-[0_30px_70px_rgba(6,27,45,0.16)]">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem]">

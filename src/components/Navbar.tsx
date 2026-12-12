@@ -33,7 +33,7 @@ export function Navbar() {
           : "bg-white/60 backdrop-blur-md py-4"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
         {/* Logo ESSENCE */}
         <a
           href="#inicio"

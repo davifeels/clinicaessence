@@ -26,7 +26,7 @@ function DifferentialIcon({ name }: { name: Differential["iconName"] }) {
 export function Differentials() {
   return (
     <section id="diferenciais" className="bg-[#061B2D] py-20 text-white sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}

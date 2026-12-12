@@ -16,7 +16,7 @@ export function Specialties() {
 
   return (
     <section id="especialidades" className="bg-[#F4F7FA] py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}

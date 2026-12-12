@@ -15,7 +15,7 @@ import { CLINIC_CONFIG, assetUrl, buildWhatsAppUrl } from "@/config/clinic";
 export function GooglePresenceSection() {
   return (
     <section className="bg-[#F4F7FA] py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <div className="grid items-center gap-12 lg:grid-cols-12">
           {/* Explicação estratégica */}
           <motion.div
